@@ -121,7 +121,7 @@ struct MiniAssetCardView: View {
                             .foregroundStyle(.white)
                             .padding(.horizontal, 6)
                             .padding(.vertical, 3)
-                            .background(Capsule().fill(Color.green))
+                            .background(Capsule().fill(GICATheme.greenGrowth))
                     }
                     SignalPillView(signal: signalValue, compact: true)
                 }
@@ -134,7 +134,7 @@ struct MiniAssetCardView: View {
                         .font(.subheadline.weight(.semibold))
                     Text(String(format: "%+.2f%%", dayChangePct))
                         .font(.caption)
-                        .foregroundStyle(dayChangePct >= 0 ? .green : .red)
+                        .foregroundStyle(dayChangePct >= 0 ? GICATheme.greenGrowth : .red)
                 }
 
                 if (cardVM?.shares ?? holding?.shares ?? 0) > 0 {
@@ -242,7 +242,7 @@ struct MiniAssetCardView: View {
                     else { p.addLine(to: CGPoint(x: x, y: ny)) }
                 }
             }
-            .stroke(goingUp ? Color.green.opacity(0.9) : Color.red.opacity(0.9), lineWidth: 2)
+            .stroke(goingUp ? GICATheme.greenGrowth.opacity(0.9) : Color.red.opacity(0.9), lineWidth: 2)
         }
     }
 

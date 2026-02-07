@@ -277,7 +277,7 @@ struct DashboardView: View {
                             .buttonStyle(.borderedProminent)
                         }
                         .padding(12)
-                        .background(RoundedRectangle(cornerRadius: 12).fill(Color.green.opacity(0.1)))
+                        .background(RoundedRectangle(cornerRadius: 12).fill(GICATheme.greenGrowth.opacity(0.1)))
                     }
                 }
                 .padding(20)
@@ -310,7 +310,7 @@ struct DashboardView: View {
                             .font(.subheadline.weight(.medium))
                         Text(item.type.rawValue)
                             .font(.caption)
-                            .foregroundStyle(item.type == .buy ? .green : .red)
+                            .foregroundStyle(item.type == .buy ? GICATheme.greenGrowth : .red)
                         Spacer()
                         Text(item.date, style: .date)
                             .font(.caption)
@@ -343,7 +343,7 @@ struct DashboardView: View {
                                 store.toggleActionDone(action.id)
                             } label: {
                                 Image(systemName: action.isDone ? "checkmark.circle.fill" : "circle")
-                                    .foregroundStyle(action.isDone ? .green : .secondary)
+                                    .foregroundStyle(action.isDone ? GICATheme.greenGrowth : .secondary)
                             }
                             .buttonStyle(.plain)
                             VStack(alignment: .leading, spacing: 2) {

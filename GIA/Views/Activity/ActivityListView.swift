@@ -86,7 +86,7 @@ struct TransactionRowView: View {
                         .font(.caption)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)
-                        .background(Capsule().fill(transaction.type == .buy ? Color.green.opacity(0.2) : Color.red.opacity(0.2)))
+                        .background(Capsule().fill(transaction.type == .buy ? GICATheme.greenGrowth.opacity(0.2) : Color.red.opacity(0.2)))
                 }
                 Text(transaction.date, style: .date)
                     .font(.caption)

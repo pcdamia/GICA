@@ -45,7 +45,7 @@ struct WatchlistStockCard: View {
                     SignalPillView(signal: stock.signal, compact: true)
                     Text(isOwned ? "Owned" : "Not Owned")
                         .font(.caption2.weight(.medium))
-                        .foregroundStyle(isOwned ? .green : .secondary)
+                        .foregroundStyle(isOwned ? GICATheme.greenGrowth : .secondary)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 3)
                         .background(Capsule().fill(Color(.tertiarySystemFill)))
@@ -56,7 +56,7 @@ struct WatchlistStockCard: View {
                         .font(.subheadline.weight(.semibold))
                     Text(String(format: "%+.2f%%", dayChangePct))
                         .font(.caption)
-                        .foregroundStyle(dayChangePct >= 0 ? .green : .red)
+                        .foregroundStyle(dayChangePct >= 0 ? GICATheme.greenGrowth : .red)
                 }
 
                 if !whyWatching.isEmpty {

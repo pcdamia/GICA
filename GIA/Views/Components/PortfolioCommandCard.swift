@@ -13,8 +13,8 @@ struct PortfolioCommandCard: View {
     var lastSnapshotDate: Date? = nil
     var isStale: Bool = false
 
-    private var plColor: Color { pl >= 0 ? .green : .red }
-    private var weeklyColor: Color { (weeklyChange?.hasPrefix("+") ?? true) ? .green : .red }
+    private var plColor: Color { pl >= 0 ? GICATheme.greenGrowth : .red }
+    private var weeklyColor: Color { (weeklyChange?.hasPrefix("+") ?? true) ? GICATheme.greenGrowth : .red }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -72,7 +72,7 @@ struct PortfolioCommandCard: View {
                     .foregroundStyle(.white)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
-                    .background(Capsule().fill(signalOfTheWeek.contains("BUY") ? Color.green : Color.blue))
+                    .background(Capsule().fill(signalOfTheWeek.contains("BUY") ? GICATheme.greenGrowth : GICATheme.gold))
             }
 
             if let checkIn = checkInSummary, !checkIn.isEmpty {

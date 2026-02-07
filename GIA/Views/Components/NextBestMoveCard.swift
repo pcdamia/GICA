@@ -31,7 +31,7 @@ struct NextBestMoveCard: View {
                 } label: {
                     HStack(spacing: 6) {
                         Image(systemName: action.isDone ? "checkmark.circle.fill" : "circle")
-                            .foregroundStyle(action.isDone ? .green : .secondary)
+                            .foregroundStyle(action.isDone ? GICATheme.greenGrowth : .secondary)
                         Text(action.isDone ? "Done" : "Mark done")
                             .font(.caption.weight(.medium))
                     }

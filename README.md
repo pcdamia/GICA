@@ -4,6 +4,8 @@ A personal investing companion app for iPhone and iPad that helps you follow a d
 
 **Repo:** [github.com/pcdamia/GICA](https://github.com/pcdamia/GICA)
 
+App icon: `icon.png` (use in GitHub **Settings → General → Social preview** as the repo image.)
+
 ---
 
 ## Features

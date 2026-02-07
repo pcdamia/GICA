@@ -31,14 +31,14 @@ struct StockCardView: View {
                     Spacer()
                     Image(systemName: dayChangePct >= 0 ? "chart.line.uptrend.xyaxis" : "chart.line.downtrend.xyaxis")
                         .font(.caption)
-                        .foregroundStyle(dayChangePct >= 0 ? .green : .red)
+                        .foregroundStyle(dayChangePct >= 0 ? GICATheme.greenGrowth : .red)
                 }
                 miniSparkline
                 Text(currentPrice)
                     .font(.subheadline.weight(.medium))
                 Text(String(format: "%+.2f%%", dayChangePct))
                     .font(.caption)
-                    .foregroundStyle(dayChangePct >= 0 ? .green : .red)
+                    .foregroundStyle(dayChangePct >= 0 ? GICATheme.greenGrowth : .red)
                 if let h = holding {
                     Text("\(formatDecimal(h.shares)) shares · \(formatCurrency(plDollars)) P/L")
                         .font(.caption2)
@@ -73,7 +73,7 @@ struct StockCardView: View {
                     else { p.addLine(to: CGPoint(x: x, y: ny)) }
                 }
             }
-            .stroke(goingUp ? Color.green.opacity(0.8) : Color.red.opacity(0.8), lineWidth: 1.5)
+            .stroke(goingUp ? GICATheme.greenGrowth.opacity(0.8) : Color.red.opacity(0.8), lineWidth: 1.5)
         }
         .frame(height: 28)
     }

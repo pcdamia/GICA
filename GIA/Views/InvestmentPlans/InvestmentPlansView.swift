@@ -62,7 +62,7 @@ struct InvestmentPlansView: View {
                             .padding(.vertical, 8)
                             .background(
                                 RoundedRectangle(cornerRadius: 8)
-                                    .fill(selectedPhaseNumber == phase.phaseNumber ? Color.accentColor : Color(.tertiarySystemBackground))
+                                    .fill(selectedPhaseNumber == phase.phaseNumber ? GICATheme.gold : Color(.tertiarySystemBackground))
                             )
                             .foregroundStyle(selectedPhaseNumber == phase.phaseNumber ? .white : .primary)
                     }
@@ -154,7 +154,7 @@ struct InvestmentPlansView: View {
             } else {
                 HStack {
                     Image(systemName: "checkmark.circle.fill")
-                        .foregroundStyle(.green)
+                        .foregroundStyle(GICATheme.greenGrowth)
                     Text("Phase complete")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
@@ -169,8 +169,8 @@ struct InvestmentPlansView: View {
         switch ticker {
         case "VOO": return .orange
         case "QQQ": return .yellow
-        case "EQIX": return .green
-        case "IONQ": return .blue
+        case "EQIX": return GICATheme.greenGrowth
+        case "IONQ": return GICATheme.gold
         default: return .gray
         }
     }

@@ -166,7 +166,7 @@ struct StockDetailView: View {
                         HStack {
                             Text(t.type.rawValue)
                                 .font(.caption)
-                                .foregroundStyle(t.type == .buy ? .green : .red)
+                                .foregroundStyle(t.type == .buy ? GICATheme.greenGrowth : .red)
                             Text(t.date, style: .date)
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
@@ -212,7 +212,7 @@ struct StockDetailView: View {
             Spacer()
             Image(systemName: dayChangePct >= 0 ? "chart.line.uptrend.xyaxis" : "chart.line.downtrend.xyaxis")
                 .font(.title2)
-                .foregroundStyle(dayChangePct >= 0 ? .green : .red)
+                .foregroundStyle(dayChangePct >= 0 ? GICATheme.greenGrowth : .red)
         }
         .padding()
         .background(RoundedRectangle(cornerRadius: 12).fill(Color(.secondarySystemBackground)))
@@ -270,7 +270,7 @@ struct StockDetailView: View {
                         Spacer()
                         if t.usedAt != nil {
                             Image(systemName: "checkmark.circle.fill")
-                                .foregroundStyle(.green)
+                                .foregroundStyle(GICATheme.greenGrowth)
                         }
                     }
                     .padding(8)
@@ -386,7 +386,7 @@ struct StockDetailView: View {
 
     private func impactColor(_ impact: EventImpact) -> Color {
         switch impact {
-        case .bullish: return Color.green.opacity(0.3)
+        case .bullish: return GICATheme.greenGrowth.opacity(0.3)
         case .bearish: return Color.red.opacity(0.3)
         case .neutral: return Color.gray.opacity(0.3)
         }

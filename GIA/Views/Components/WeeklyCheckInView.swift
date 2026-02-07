@@ -73,7 +73,7 @@ struct WeeklyCheckInView: View {
             HStack(spacing: 12) {
                 Image(systemName: done ? "checkmark.circle.fill" : "circle")
                     .font(.body)
-                    .foregroundStyle(done ? .green : .secondary)
+                    .foregroundStyle(done ? GICATheme.greenGrowth : .secondary)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(day)
                         .font(.subheadline.weight(.medium))

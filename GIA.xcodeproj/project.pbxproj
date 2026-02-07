@@ -46,6 +46,7 @@
 		D20000000000000000000002 /* AddTickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000002 /* AddTickerSheet.swift */; };
 		E20000000000000000000001 /* ComponentViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000001 /* ComponentViewModels.swift */; };
 		E20000000000000000000002 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000002 /* DashboardViewModel.swift */; };
+		F20000000000000000000001 /* GICATheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* GICATheme.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -89,6 +90,7 @@
 		D10000000000000000000002 /* AddTickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTickerSheet.swift; sourceTree = "<group>"; };
 		E10000000000000000000001 /* ComponentViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentViewModels.swift; sourceTree = "<group>"; };
 		E10000000000000000000002 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		F10000000000000000000001 /* GICATheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GICATheme.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -177,6 +179,7 @@
 			isa = PBXGroup;
 			children = (
 				B20000000000000000000008 /* ExplainLikeGrandpaView.swift */,
+				F10000000000000000000001 /* GICATheme.swift */,
 				B20000000000000000000004 /* GrandpaWeeklyNoteCard.swift */,
 				B20000000000000000000005 /* MiniAssetCardView.swift */,
 				B20000000000000000000006 /* NextBestMoveCard.swift */,
@@ -354,6 +357,7 @@
 				D20000000000000000000002 /* AddTickerSheet.swift in Sources */,
 				E20000000000000000000001 /* ComponentViewModels.swift in Sources */,
 				E20000000000000000000002 /* DashboardViewModel.swift in Sources */,
+				F20000000000000000000001 /* GICATheme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

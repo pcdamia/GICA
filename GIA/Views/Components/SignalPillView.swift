@@ -16,8 +16,8 @@ struct SignalPillView: View {
 
     private var color: Color {
         switch signal {
-        case .buyZone: return Color.green
-        case .hold: return Color.blue
+        case .buyZone: return GICATheme.greenGrowth
+        case .hold: return GICATheme.gold
         case .wait: return Color.gray
         case .trim: return Color.orange
         case .avoid: return Color.red
