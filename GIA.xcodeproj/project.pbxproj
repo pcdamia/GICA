@@ -1,0 +1,493 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* GIAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* GIAApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* DataStore.swift */; };
+		A10000000000000000000004 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* Enums.swift */; };
+		A10000000000000000000005 /* Stock.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* Stock.swift */; };
+		A10000000000000000000006 /* Holding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* Holding.swift */; };
+		A10000000000000000000007 /* PriceSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* PriceSnapshot.swift */; };
+		A10000000000000000000008 /* Thesis.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* Thesis.swift */; };
+		A10000000000000000000009 /* BuyTrigger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* BuyTrigger.swift */; };
+		A1000000000000000000000A /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* Plan.swift */; };
+		A1000000000000000000000B /* Action.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* Action.swift */; };
+		A1000000000000000000000C /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* Event.swift */; };
+		A1000000000000000000000D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* DashboardView.swift */; };
+		A1000000000000000000000E /* StockDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* StockDetailView.swift */; };
+		A1000000000000000000000F /* InvestmentPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* InvestmentPlansView.swift */; };
+		A10000000000000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* SettingsView.swift */; };
+		A10000000000000000000011 /* PortfolioMiniChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* PortfolioMiniChart.swift */; };
+		A10000000000000000000012 /* StockCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* StockCardView.swift */; };
+		A10000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* Assets.xcassets */; };
+		B10000000000000000000001 /* DashboardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* DashboardState.swift */; };
+		B10000000000000000000002 /* SignalPillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* SignalPillView.swift */; };
+		B10000000000000000000003 /* PortfolioCommandCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* PortfolioCommandCard.swift */; };
+		B10000000000000000000004 /* GrandpaWeeklyNoteCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* GrandpaWeeklyNoteCard.swift */; };
+		B10000000000000000000005 /* MiniAssetCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* MiniAssetCardView.swift */; };
+		B10000000000000000000006 /* NextBestMoveCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* NextBestMoveCard.swift */; };
+		B10000000000000000000007 /* WeeklyCheckInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* WeeklyCheckInView.swift */; };
+		B10000000000000000000008 /* ExplainLikeGrandpaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000008 /* ExplainLikeGrandpaView.swift */; };
+		B40000000000000000000001 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000001 /* Transaction.swift */; };
+		B40000000000000000000002 /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000002 /* AddTransactionView.swift */; };
+		B40000000000000000000003 /* ActivityListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000003 /* ActivityListView.swift */; };
+		C20000000000000000000001 /* BrokerLinkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000001 /* BrokerLinkService.swift */; };
+		C20000000000000000000002 /* ToastBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000002 /* ToastBanner.swift */; };
+		C20000000000000000000003 /* AddEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000003 /* AddEventView.swift */; };
+		C20000000000000000000004 /* TriggersListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000004 /* TriggersListView.swift */; };
+		C20000000000000000000005 /* ThesisEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000005 /* ThesisEditorSheet.swift */; };
+		D20000000000000000000001 /* WatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000001 /* WatchlistView.swift */; };
+		D20000000000000000000002 /* AddTickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000002 /* AddTickerSheet.swift */; };
+		E20000000000000000000001 /* ComponentViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000001 /* ComponentViewModels.swift */; };
+		E20000000000000000000002 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000002 /* DashboardViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A30000000000000000000001 /* GIA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GIA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000001 /* GIAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIAApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* Stock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stock.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* Holding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Holding.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* PriceSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceSnapshot.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* Thesis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Thesis.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* BuyTrigger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuyTrigger.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* Plan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* Action.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Action.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* StockDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockDetailView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* InvestmentPlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentPlansView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* PortfolioMiniChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioMiniChart.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* StockCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockCardView.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20000000000000000000001 /* DashboardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardState.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* SignalPillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalPillView.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* PortfolioCommandCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioCommandCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* GrandpaWeeklyNoteCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrandpaWeeklyNoteCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000005 /* MiniAssetCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniAssetCardView.swift; sourceTree = "<group>"; };
+		B20000000000000000000006 /* NextBestMoveCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextBestMoveCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000007 /* WeeklyCheckInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyCheckInView.swift; sourceTree = "<group>"; };
+		B20000000000000000000008 /* ExplainLikeGrandpaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplainLikeGrandpaView.swift; sourceTree = "<group>"; };
+		B30000000000000000000001 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		B30000000000000000000002 /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		B30000000000000000000003 /* ActivityListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityListView.swift; sourceTree = "<group>"; };
+		C10000000000000000000001 /* BrokerLinkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrokerLinkService.swift; sourceTree = "<group>"; };
+		C10000000000000000000002 /* ToastBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastBanner.swift; sourceTree = "<group>"; };
+		C10000000000000000000003 /* AddEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventView.swift; sourceTree = "<group>"; };
+		C10000000000000000000004 /* TriggersListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriggersListView.swift; sourceTree = "<group>"; };
+		C10000000000000000000005 /* ThesisEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThesisEditorSheet.swift; sourceTree = "<group>"; };
+		D10000000000000000000001 /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		D10000000000000000000002 /* AddTickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTickerSheet.swift; sourceTree = "<group>"; };
+		E10000000000000000000001 /* ComponentViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentViewModels.swift; sourceTree = "<group>"; };
+		E10000000000000000000002 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000002 /* GIA */,
+				A50000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000001 /* GIA.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000002 /* GIA */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* GIAApp.swift */,
+				A20000000000000000000002 /* ContentView.swift */,
+				A50000000000000000000004 /* Models */,
+				A50000000000000000000005 /* Services */,
+				E50000000000000000000001 /* ViewModels */,
+				A50000000000000000000006 /* Views */,
+				A20000000000000000000013 /* Assets.xcassets */,
+			);
+			path = GIA;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000001 /* DashboardState.swift */,
+				A20000000000000000000004 /* Enums.swift */,
+				A20000000000000000000005 /* Stock.swift */,
+				A20000000000000000000006 /* Holding.swift */,
+				A20000000000000000000007 /* PriceSnapshot.swift */,
+				A20000000000000000000008 /* Thesis.swift */,
+				A20000000000000000000009 /* BuyTrigger.swift */,
+				A2000000000000000000000A /* Plan.swift */,
+				A2000000000000000000000B /* Action.swift */,
+				A2000000000000000000000C /* Event.swift */,
+				B30000000000000000000001 /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* BrokerLinkService.swift */,
+				A20000000000000000000003 /* DataStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000007 /* Components */,
+				A50000000000000000000008 /* Dashboard */,
+				A50000000000000000000009 /* StockDetail */,
+				A5000000000000000000000A /* InvestmentPlans */,
+				A5000000000000000000000B /* Settings */,
+				A5000000000000000000000C /* Activity */,
+				A5000000000000000000000D /* Watchlist */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000007 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000008 /* ExplainLikeGrandpaView.swift */,
+				B20000000000000000000004 /* GrandpaWeeklyNoteCard.swift */,
+				B20000000000000000000005 /* MiniAssetCardView.swift */,
+				B20000000000000000000006 /* NextBestMoveCard.swift */,
+				A20000000000000000000011 /* PortfolioMiniChart.swift */,
+				B20000000000000000000003 /* PortfolioCommandCard.swift */,
+				B20000000000000000000002 /* SignalPillView.swift */,
+				A20000000000000000000012 /* StockCardView.swift */,
+				B20000000000000000000007 /* WeeklyCheckInView.swift */,
+				C10000000000000000000002 /* ToastBanner.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000008 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000D /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000009 /* StockDetail */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000003 /* AddEventView.swift */,
+				C10000000000000000000004 /* TriggersListView.swift */,
+				C10000000000000000000005 /* ThesisEditorSheet.swift */,
+				A2000000000000000000000E /* StockDetailView.swift */,
+			);
+			path = StockDetail;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000A /* InvestmentPlans */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000F /* InvestmentPlansView.swift */,
+			);
+			path = InvestmentPlans;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000010 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000C /* Activity */ = {
+			isa = PBXGroup;
+			children = (
+				B30000000000000000000002 /* AddTransactionView.swift */,
+				B30000000000000000000003 /* ActivityListView.swift */,
+			);
+			path = Activity;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000D /* Watchlist */ = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000001 /* WatchlistView.swift */,
+				D10000000000000000000002 /* AddTickerSheet.swift */,
+			);
+			path = Watchlist;
+			sourceTree = "<group>";
+		};
+		E50000000000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000001 /* ComponentViewModels.swift */,
+				E10000000000000000000002 /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000000000000000000001 /* GIA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "GIA" */;
+			buildPhases = (
+				A70000000000000000000001 /* Sources */,
+				A40000000000000000000001 /* Frameworks */,
+				A70000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GIA;
+			productName = GIA;
+			productReference = A30000000000000000000001 /* GIA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "GIA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000000000000000000001;
+			productRefGroup = A50000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000000000000000000001 /* GIA */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A70000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* GIAApp.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000003 /* DataStore.swift in Sources */,
+				A10000000000000000000004 /* Enums.swift in Sources */,
+				A10000000000000000000005 /* Stock.swift in Sources */,
+				A10000000000000000000006 /* Holding.swift in Sources */,
+				A10000000000000000000007 /* PriceSnapshot.swift in Sources */,
+				A10000000000000000000008 /* Thesis.swift in Sources */,
+				A10000000000000000000009 /* BuyTrigger.swift in Sources */,
+				A1000000000000000000000A /* Plan.swift in Sources */,
+				A1000000000000000000000B /* Action.swift in Sources */,
+				A1000000000000000000000C /* Event.swift in Sources */,
+				A1000000000000000000000D /* DashboardView.swift in Sources */,
+				A1000000000000000000000E /* StockDetailView.swift in Sources */,
+				A1000000000000000000000F /* InvestmentPlansView.swift in Sources */,
+				A10000000000000000000010 /* SettingsView.swift in Sources */,
+				A10000000000000000000011 /* PortfolioMiniChart.swift in Sources */,
+				A10000000000000000000012 /* StockCardView.swift in Sources */,
+				B10000000000000000000001 /* DashboardState.swift in Sources */,
+				B10000000000000000000002 /* SignalPillView.swift in Sources */,
+				B10000000000000000000003 /* PortfolioCommandCard.swift in Sources */,
+				B10000000000000000000004 /* GrandpaWeeklyNoteCard.swift in Sources */,
+				B10000000000000000000005 /* MiniAssetCardView.swift in Sources */,
+				B10000000000000000000006 /* NextBestMoveCard.swift in Sources */,
+				B10000000000000000000007 /* WeeklyCheckInView.swift in Sources */,
+				B10000000000000000000008 /* ExplainLikeGrandpaView.swift in Sources */,
+				B40000000000000000000001 /* Transaction.swift in Sources */,
+				B40000000000000000000002 /* AddTransactionView.swift in Sources */,
+				B40000000000000000000003 /* ActivityListView.swift in Sources */,
+				C20000000000000000000001 /* BrokerLinkService.swift in Sources */,
+				C20000000000000000000002 /* ToastBanner.swift in Sources */,
+				C20000000000000000000003 /* AddEventView.swift in Sources */,
+				C20000000000000000000004 /* TriggersListView.swift in Sources */,
+				C20000000000000000000005 /* ThesisEditorSheet.swift in Sources */,
+				D20000000000000000000001 /* WatchlistView.swift in Sources */,
+				D20000000000000000000002 /* AddTickerSheet.swift in Sources */,
+				E20000000000000000000001 /* ComponentViewModels.swift in Sources */,
+				E20000000000000000000002 /* DashboardViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationScene_Manifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gia.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationScene_Manifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gia.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "GIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000001 /* Debug */,
+				AA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget "GIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000003 /* Debug */,
+				AA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000000000000000000001 /* Project object */;
+}
