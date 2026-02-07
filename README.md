@@ -1,4 +1,4 @@
-# Grandpa Investor Companion (GIA)
+# Grandpa Investor Companion App (GICA)
 
 A personal investing companion app for iPhone and iPad that helps you follow a disciplined investment plan with signals, triggers, and weekly check-ins. **The app does not execute trades**—use your broker (e.g. Fidelity) for that.
 
@@ -28,36 +28,8 @@ A personal investing companion app for iPhone and iPad that helps you follow a d
 ## Build and Run
 
 1. Clone the repo: `git clone https://github.com/pcdamia/GICA.git`
-2. Open `GIA.xcodeproj` in Xcode.
+2. Open `GICA.xcodeproj` in Xcode.
 3. Select a simulator or device and run (⌘R).
-
----
-
-## Project Structure
-
-```
-GIA/
-├── GIAApp.swift
-├── ContentView.swift          # Tabs: Home, Plans, Activity, Watchlist
-├── Models/                    # Stock, Holding, Transaction, PriceSnapshot, Thesis, BuyTrigger, Plan, Event, etc.
-├── Services/
-│   ├── DataStore.swift       # Persistence, portfolio math, trigger evaluation
-│   ├── BrokerLinkService.swift
-│   └── PriceService.swift
-├── ViewModels/
-│   ├── ComponentViewModels.swift  # MiniAssetCardVM, TriggerHitVM, etc.
-│   └── DashboardViewModel.swift
-└── Views/
-    ├── Components/           # Cards, SignalPill, ToastBanner, etc.
-    ├── Dashboard/
-    ├── StockDetail/
-    ├── Watchlist/
-    ├── Activity/
-    ├── InvestmentPlans/
-    └── Settings/
-```
-
-See `docs/MVP_Definition_of_Done.md` for the MVP checklist.
 
 ---
 
